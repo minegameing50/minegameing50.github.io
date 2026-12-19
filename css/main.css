@@ -1239,3 +1239,26 @@ html.dark {
 }
 
 
+
+/* Case Study button (project cards) */
+.case-study-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.45rem 1rem;
+  border-radius: 9999px;
+  border: 2px solid var(--primary);
+  color: var(--primary);
+  background: transparent;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+.case-study-btn:hover {
+  background: var(--primary);
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(var(--primary-rgb), 0.35);
+}

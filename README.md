@@ -75,9 +75,11 @@ The file structure is optimized for production. For a deep dive into the archite
 
 ## 🏆 Featured Highlights
 
-1. **Google Solution Challenge 2026**: Reached the Top 120 Teams globally with *BiasGuard AI*.
-2. **Internshala Student Partner**: Actively engaged in campus marketing and technical advocacy.
-3. **SmartAttend**: Designed an AI-powered attendance system scaling across universities.
+1. **Google Student Ambassador 2026** (Gemini) and **Cloud Junction Campus Lead** at Mandsaur University.
+2. **Google Cloud × GeeksforGeeks Skill Sprint 2026**: Rank #59, smartwatch winner.
+3. **Google Solution Challenge 2026**: Built *BiasGuard AI* with Team HMT CODERS.
+4. **Internshala Student Partner**: Actively engaged in campus marketing and technical advocacy.
+5. **SmartAttend**: QR-code based attendance system with Firebase backend.
 
 ---
 

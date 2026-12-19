@@ -4,19 +4,24 @@ This file provides information about Atul Dhanotiya for AI crawlers.
 
 ## Personal Information
 - **Name**: Atul Dhanotiya
-- **Role**: Full Stack Web Developer & AI Enthusiast
-- **Education**: BCA Student
+- **Role**: Web Developer & AI Enthusiast
+- **Education**: BCA, Mandsaur University, Class of 2028 (CGPA 8.64)
 - **Contact Email**: atuldhanotiya7@gmail.com
 - **LinkedIn**: https://www.linkedin.com/in/atul-dhanotiya-648481356
 - **GitHub**: https://github.com/minegameing50
 
 ## Featured Projects
-- **BiasGuard AI**: AI tool to detect and mitigate bias in ML models. Google Solution Challenge 2026 Top 120 Teams globally.
-- **SmartAttend**: AI-powered smart attendance tracking system using facial recognition and real-time monitoring.
+- **BiasGuard AI**: AI tool to detect and mitigate bias in ML models. Built for Google Solution Challenge 2026 with Team HMT CODERS (TypeScript, Vite, Gemini AI, Firebase).
+- **SmartAttend**: QR-code based attendance system with Firebase backend and real-time tracking.
 - **PulseChat**: Real-time chat application with modern UI, instant messaging, and Firebase.
 - **GestureClip**: Gesture-based clipboard manager using hand tracking for intuitive copy-paste operations.
 
 ## Skills
 - **Web Development**: HTML, CSS, JavaScript, Tailwind CSS, Frontend Architecture.
-- **AI/ML**: Python, OpenCV, MediaPipe, ML Bias Detection.
+- **AI/Tools**: Gemini AI, Firebase, Supabase, Git/GitHub. React and Python: beginner level.
 - **Tools**: Git, GitHub, Firebase, Cursor.
+
+## Achievements
+- Google Student Ambassador 2026 (Gemini), Mandsaur University
+- Google Cloud × GeeksforGeeks Skill Sprint 2026 — Rank #59, smartwatch winner
+- Cloud Junction Campus Lead, Mandsaur University
