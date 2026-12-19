@@ -1262,3 +1262,8 @@ html.dark {
   transform: translateY(-2px);
   box-shadow: 0 6px 18px rgba(var(--primary-rgb), 0.35);
 }
+
+/* Project card action links: one shared center line */
+div:has(> .case-study-btn) { align-items: center; }
+div:has(> .case-study-btn) > a { display: inline-flex; align-items: center; line-height: 1; }
+div:has(> .case-study-btn) > a:not(.case-study-btn) { padding-top: 0.45rem; padding-bottom: 0.45rem; }
