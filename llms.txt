@@ -5,7 +5,7 @@ This file provides information about Atul Dhanotiya for AI crawlers.
 ## Personal Information
 - **Name**: Atul Dhanotiya
 - **Role**: Web Developer & AI Enthusiast
-- **Education**: BCA, Mandsaur University, Class of 2028 (CGPA 8.64)
+- **Education**: BCA, Mandsaur University (CGPA 8.64)
 - **Contact Email**: atuldhanotiya7@gmail.com
 - **LinkedIn**: https://www.linkedin.com/in/atul-dhanotiya-648481356
 - **GitHub**: https://github.com/minegameing50
@@ -20,6 +20,15 @@ This file provides information about Atul Dhanotiya for AI crawlers.
 - **Web Development**: HTML, CSS, JavaScript, Tailwind CSS, Frontend Architecture.
 - **AI/Tools**: Gemini AI, Firebase, Supabase, Git/GitHub. React and Python: beginner level.
 - **Tools**: Git, GitHub, Firebase, Cursor.
+
+## Experience
+- **Web Development Intern** — InAmigos Foundation (IAF), Jul 2026
+- **Internshala Student Partner** — Internshala, Jun–Aug 2026
+- **Google Student Ambassador 2026 (Gemini)** — Mandsaur University, Nov 2026 – Present
+- **Cloud Junction Campus Lead** — Mandsaur University, Dec 2026
+- **Unstop Campus Champions** — Trial Tasks Completed, Dec 2026
+- **CampusCrew Ambassador** — CampusCrew, Dec 2026
+- **Qiskit Fall Fest Ambassador** — Qiskit Fall Fest, Sep–Oct 2026
 
 ## Achievements
 - Google Student Ambassador 2026 (Gemini), Mandsaur University
